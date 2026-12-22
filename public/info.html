@@ -1,1 +1,38 @@
-<!-- Info page placeholder -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vehicle Management System - Info</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #222;
+    }
+    h1 {
+      color: #1a56db;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Vehicle Management System - Information</h1>
+  <p>This static HTML page is served using Node.js built-in <code>fs.readFile()</code> from <code>public/info.html</code>.</p>
+  <h2>Available Part A Endpoints</h2>
+  <ul>
+    <li><code>GET /</code> - Welcome HTML page</li>
+    <li><code>GET /vehicles</code> - List all vehicle records (JSON)</li>
+    <li><code>GET /about</code> - Application information</li>
+    <li><code>GET /info</code> - This information page</li>
+    <li><code>POST /add-vehicle</code> - Add a new vehicle record (JSON)</li>
+  </ul>
+</body>
+</html>
